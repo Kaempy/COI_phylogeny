@@ -62,3 +62,30 @@ png(file.path(out, "06_final_tree.png"), width = 2700, height = 1500, res = 300)
 draw(); invisible(dev.off())
 pdf(file.path(out, "06_final_tree.pdf"), width = 9, height = 5)
 draw(); invisible(dev.off())
+
+# Second figure: the ML tree with the wild boar, where the root is misplaced.
+# Branching order only, because the wild boar branch is too long to draw to scale.
+ml <- read.tree(file.path(out, "05_trees.nwk"))[["ML"]]
+ml <- rotateConstr(ml, c("Sus_scrofa", "Homo_denisovan", "Pan_troglodytes",
+                         "Pan_paniscus", "Homo_neanderthalensis", "Homo_sapiens"))
+ml_nodes <- Ntip(ml) + seq_len(Nnode(ml))
+ml_text  <- sapply(ml_nodes, function(n) {
+  if (length(members(ml, n)) > 4) return("")   # root and all-hominid node
+  floor(as.numeric(ml$node.label[n - Ntip(ml)]) + 0.5)
+})
+cat("ML node labels:", ml_text[ml_text != ""], "\n")
+
+png(file.path(out, "06_ml_tree.png"), width = 2700, height = 1200, res = 300)
+par(mar = c(0.5, 1, 2, 1), xpd = NA)
+is_boar <- ml$tip.label == "Sus_scrofa"
+plot(ml, use.edge.length = FALSE, node.depth = 2, show.tip.label = FALSE,
+     edge.width = 2, x.lim = c(0, 7),
+     edge.color = ifelse(ml$edge[, 2] == which(is_boar), "grey60", "black"))
+pos  <- get("last_plot.phylo", envir = .PlotPhyloEnv)
+tips <- seq_len(Ntip(ml))
+text(pos$xx[tips] + 0.08, pos$yy[tips], parse(text = names_shown[ml$tip.label]),
+     adj = 0, col = ifelse(is_boar, "grey45", "black"))
+text(pos$xx[ml_nodes] - 0.05, pos$yy[ml_nodes] + 0.2, ml_text, adj = 1, cex = 0.8,
+     col = "#1F5FA8")
+title("Maximum likelihood tree with the wild boar", line = 0.6)
+invisible(dev.off())

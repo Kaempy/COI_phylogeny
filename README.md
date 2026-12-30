@@ -16,7 +16,7 @@ Neighbour-joining tree with TN93 distances. The numbers are bootstrap support (%
 | `03_distances.R` | Comparison of p-distance, JC69, K80 and TN93 |
 | `04_bootstrap.R` | Neighbour-joining tree with 1,000 bootstrap replicates |
 | `05_methods.R` | UPGMA, maximum parsimony and maximum likelihood |
-| `06_figure.R` | Final tree figure |
+| `06_figure.R` | Final tree and ML tree figures |
 | `data/` | COI sequences of the six species, provided in the course |
 | `results/` | Output of each script, with matching numbers |
 
