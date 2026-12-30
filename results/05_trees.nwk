@@ -1,0 +1,4 @@
+NJ((((Homo_sapiens:0.00514784853,Homo_neanderthalensis:0.005333740709):0.005026476531,Homo_denisovan:0.01293427671):0.03629647712,(Pan_paniscus:0.02358871624,Pan_troglodytes:0.01690317033):0.03279791106):0,Sus_scrofa:0.2044312743);
+UPGMA(Sus_scrofa:0.1270602331,((Homo_denisovan:0.01160077393,(Homo_neanderthalensis:0.005240794619,Homo_sapiens:0.005240794619):0.00635997931):0.03864752831,(Pan_paniscus:0.02024594329,Pan_troglodytes:0.02024594329):0.03000235895):0.07681193082);
+MP(((Pan_paniscus,Pan_troglodytes),(Homo_denisovan,(Homo_neanderthalensis,Homo_sapiens))),Sus_scrofa);
+ML((((Pan_paniscus:0.02768886723,Pan_troglodytes:0.01676609617)96.7:0.09711478968,(Homo_neanderthalensis:0.006826687591,Homo_sapiens:0.00389079235)69.2:0.00574755277)48.5:0.01355776435,Homo_denisovan:1e-08)NA:0,Sus_scrofa:3.096245967)100;

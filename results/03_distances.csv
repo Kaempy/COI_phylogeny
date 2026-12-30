@@ -1,0 +1,16 @@
+"species_1","species_2","raw","JC69","K80","TN93"
+"Pan_paniscus","Pan_troglodytes",0.0389,0.04,0.0404,0.0405
+"Pan_paniscus","Homo_denisovan",0.096,0.1027,0.1061,0.1073
+"Pan_paniscus","Homo_neanderthalensis",0.0914,0.0975,0.1005,0.1016
+"Pan_paniscus","Homo_sapiens",0.0927,0.099,0.1021,0.1032
+"Pan_paniscus","Sus_scrofa",0.216,0.2547,0.2577,0.2602
+"Pan_troglodytes","Homo_denisovan",0.0901,0.096,0.0991,0.0996
+"Pan_troglodytes","Homo_neanderthalensis",0.0869,0.0924,0.0951,0.0956
+"Pan_troglodytes","Homo_sapiens",0.0869,0.0924,0.0951,0.0956
+"Pan_troglodytes","Sus_scrofa",0.2121,0.2492,0.252,0.2547
+"Homo_denisovan","Homo_neanderthalensis",0.024,0.0244,0.0245,0.0246
+"Homo_denisovan","Homo_sapiens",0.0214,0.0217,0.0218,0.0218
+"Homo_denisovan","Sus_scrofa",0.2108,0.2474,0.2503,0.2525
+"Homo_neanderthalensis","Homo_sapiens",0.0104,0.0104,0.0105,0.0105
+"Homo_neanderthalensis","Sus_scrofa",0.2088,0.2447,0.2473,0.2497
+"Homo_sapiens","Sus_scrofa",0.2114,0.2483,0.2512,0.2535

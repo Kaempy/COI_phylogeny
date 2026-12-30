@@ -1,0 +1,7 @@
+"","Pan_paniscus","Pan_troglodytes","Homo_denisovan","Homo_neanderthalensis","Homo_sapiens","Sus_scrofa"
+"Pan_paniscus",0,0.038911,0.095979,0.09144,0.092737,0.215953
+"Pan_troglodytes",0.038911,0,0.090143,0.0869,0.0869,0.212062
+"Homo_denisovan",0.095979,0.090143,0,0.023995,0.021401,0.210765
+"Homo_neanderthalensis",0.09144,0.0869,0.023995,0,0.010376,0.20882
+"Homo_sapiens",0.092737,0.0869,0.021401,0.010376,0,0.211414
+"Sus_scrofa",0.215953,0.212062,0.210765,0.20882,0.211414,0
